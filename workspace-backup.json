@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-03T00:36:03.436Z",
+  "columns": [
+    {
+      "id": "col-fasting",
+      "name": "Fasting",
+      "accent": "indigo",
+      "order": 0,
+      "isDefault": true,
+      "notes": "Hydrate with water and electrolytes during the fasting window."
+    },
+    {
+      "id": "col-exercise",
+      "name": "Exercise",
+      "accent": "emerald",
+      "order": 1,
+      "isDefault": true,
+      "notes": "10m dynamic warmup before heavy sets; log recovery notes."
+    },
+    {
+      "id": "col-cooking",
+      "name": "Cooking",
+      "accent": "amber",
+      "order": 2,
+      "isDefault": true,
+      "notes": "Prep proteins and chopped greens ahead for weekday meals."
+    },
+    {
+      "id": "col-treasury",
+      "name": "Treasury",
+      "accent": "teal",
+      "order": 3,
+      "isDefault": true,
+      "notes": "Reconcile weekly expenses and verify scheduled transfers."
+    },
+    {
+      "id": "col-laundry",
+      "name": "Laundry",
+      "accent": "sky",
+      "order": 4,
+      "isDefault": true,
+      "notes": "Sort darks and delicates before starting Sunday cycle."
+    },
+    {
+      "id": "col-car",
+      "name": "Car Maintenance",
+      "accent": "rose",
+      "order": 5,
+      "isDefault": true,
+      "notes": "Check tire pressure and fluid levels every other Sunday."
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-sun-fullsets",
+      "columnId": "col-exercise",
+      "day": 0,
+      "startMinutes": 360,
+      "endMinutes": 450,
+      "title": "Full sets",
+      "notes": "Strength compound session",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 10,
+      "alarms": [
+        {
+          "id": "al-1",
+          "timeMinutes": 360,
+          "label": "Warmup start",
+          "enabled": true,
+          "tone": "chime"
+        },
+        {
+          "id": "al-2",
+          "timeMinutes": 435,
+          "label": "Cooldown stretch",
+          "enabled": true,
+          "tone": "bell"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": true,
+      "source": "routine"
+    },
+    {
+      "id": "ev-sun-washday",
+      "columnId": "col-laundry",
+      "day": 0,
+      "startMinutes": 480,
+      "endMinutes": 570,
+      "title": "Wash day",
+      "notes": "Whites, darks, and fold cycle",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-3",
+          "timeMinutes": 525,
+          "label": "Switch to dryer",
+          "enabled": true,
+          "tone": "pulse"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": true,
+      "source": "routine"
+    },
+    {
+      "id": "ev-sun-washcar",
+      "columnId": "col-car",
+      "day": 0,
+      "startMinutes": 960,
+      "endMinutes": 1020,
+      "title": "Wash car",
+      "notes": "Exterior wash & tire pressure check",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 10,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": true,
+      "source": "routine"
+    },
+    {
+      "id": "ev-sun-cooking",
+      "columnId": "col-cooking",
+      "day": 0,
+      "startMinutes": 1320,
+      "endMinutes": 1380,
+      "title": "Cooking",
+      "notes": "Weekly meal batch prep",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-4",
+          "timeMinutes": 1360,
+          "label": "Check oven & pack containers",
+          "enabled": true,
+          "tone": "chime"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-mon-beginfast",
+      "columnId": "col-fasting",
+      "day": 1,
+      "startMinutes": 1080,
+      "endMinutes": 1140,
+      "title": "Begin fast",
+      "notes": "24-hour fasting window starts",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-5",
+          "timeMinutes": 1070,
+          "label": "Final hydration reminder",
+          "enabled": true,
+          "tone": "chime"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-mon-dishes",
+      "columnId": "col-cooking",
+      "day": 1,
+      "startMinutes": 1200,
+      "endMinutes": 1260,
+      "title": "Dishes",
+      "notes": "Reset kitchen & sanitize counters",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 10,
+      "alarms": [
+        {
+          "id": "al-6",
+          "timeMinutes": 1245,
+          "label": "Start dishwasher cycle",
+          "enabled": true,
+          "tone": "bell"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-tue-restday",
+      "columnId": "col-exercise",
+      "day": 2,
+      "startMinutes": 360,
+      "endMinutes": 420,
+      "title": "Rest day",
+      "notes": "Active mobility & light walk",
+      "notifyEnabled": false,
+      "notifyBeforeMinutes": 10,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-tue-endfast",
+      "columnId": "col-fasting",
+      "day": 2,
+      "startMinutes": 1080,
+      "endMinutes": 1140,
+      "title": "End fast",
+      "notes": "Break fast with light protein",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-7",
+          "timeMinutes": 1080,
+          "label": "Fast complete chime",
+          "enabled": true,
+          "tone": "chime"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-wed-restend",
+      "columnId": "col-exercise",
+      "day": 3,
+      "startMinutes": 360,
+      "endMinutes": 420,
+      "title": "Rest end",
+      "notes": "Morning mobility & readiness check",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 10,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine",
+      "failed": true
+    },
+    {
+      "id": "ev-wed-camp101",
+      "columnId": "col-exercise",
+      "day": 3,
+      "startMinutes": 1200,
+      "endMinutes": 1290,
+      "title": "Camp 101",
+      "notes": "Evening conditioning session",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-8",
+          "timeMinutes": 1185,
+          "label": "Leave for Camp 101",
+          "enabled": true,
+          "tone": "bell"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-thu-restday",
+      "columnId": "col-exercise",
+      "day": 4,
+      "startMinutes": 360,
+      "endMinutes": 420,
+      "title": "Rest day",
+      "notes": "Recovery & stretching",
+      "notifyEnabled": false,
+      "notifyBeforeMinutes": 10,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-fri-cardio",
+      "columnId": "col-exercise",
+      "day": 5,
+      "startMinutes": 360,
+      "endMinutes": 450,
+      "title": "Exercise, cardio",
+      "notes": "Zone 2 endurance & intervals",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 10,
+      "alarms": [
+        {
+          "id": "al-9",
+          "timeMinutes": 360,
+          "label": "Start cardio timer",
+          "enabled": true,
+          "tone": "pulse"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-fri-cleancar",
+      "columnId": "col-car",
+      "day": 5,
+      "startMinutes": 960,
+      "endMinutes": 1020,
+      "title": "Clean car",
+      "notes": "Interior vacuum & glass wipe",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-fri-beginfast",
+      "columnId": "col-fasting",
+      "day": 5,
+      "startMinutes": 1080,
+      "endMinutes": 1140,
+      "title": "Begin fast",
+      "notes": "Weekend fasting window begins",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-sat-endfast",
+      "columnId": "col-fasting",
+      "day": 6,
+      "startMinutes": 1080,
+      "endMinutes": 1140,
+      "title": "End fast",
+      "notes": "Close fasting window",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    },
+    {
+      "id": "ev-sat-checkoff",
+      "columnId": "col-treasury",
+      "day": 6,
+      "startMinutes": 1200,
+      "endMinutes": 1260,
+      "title": "Checkoff",
+      "notes": "Weekly budget & ledger reconciliation",
+      "notifyEnabled": true,
+      "notifyBeforeMinutes": 15,
+      "alarms": [
+        {
+          "id": "al-10",
+          "timeMinutes": 1200,
+          "label": "Open treasury ledger",
+          "enabled": true,
+          "tone": "chime"
+        }
+      ],
+      "habitTrackable": true,
+      "completed": false,
+      "source": "routine"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-mon-1",
+      "title": "Prep lunch containers for Tuesday",
+      "day": 1,
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "scheduledStartMinutes": 1215,
+      "alarmEnabled": true,
+      "completed": false,
+      "source": "local"
+    },
+    {
+      "id": "task-mon-2",
+      "title": "Check grocery list & pantry stock",
+      "day": 1,
+      "priority": 2,
+      "estimatedMinutes": 30,
+      "scheduledStartMinutes": 990,
+      "alarmEnabled": false,
+      "completed": false,
+      "source": "local"
+    },
+    {
+      "id": "task-mon-3",
+      "title": "Review treasury receipts",
+      "day": 1,
+      "priority": 3,
+      "estimatedMinutes": 20,
+      "scheduledStartMinutes": null,
+      "alarmEnabled": false,
+      "completed": false,
+      "source": "local"
+    },
+    {
+      "id": "task-sun-1",
+      "title": "Restock detergent & microfiber cloths",
+      "day": 0,
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "scheduledStartMinutes": 660,
+      "alarmEnabled": false,
+      "completed": true,
+      "source": "local"
+    },
+    {
+      "id": "task-wed-1",
+      "title": "Pack Camp 101 gear & water bottle",
+      "day": 3,
+      "priority": 1,
+      "estimatedMinutes": 15,
+      "scheduledStartMinutes": 1140,
+      "alarmEnabled": true,
+      "completed": false,
+      "source": "local",
+      "failed": true
+    },
+    {
+      "id": "task-sat-1",
+      "title": "Export weekly treasury summary",
+      "day": 6,
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "scheduledStartMinutes": 1140,
+      "alarmEnabled": false,
+      "completed": false,
+      "source": "local"
+    }
+  ],
+  "preferences": {
+    "clockFormat": "24h",
+    "timelineStartHour": 5,
+    "rowDensity": "standard",
+    "showActiveFrozenColumn": true,
+    "defaultBlockMinutes": 60,
+    "defaultNotifyBeforeMinutes": 10
+  },
+  "darkMode": false,
+  "hideCompleted": false,
+  "splitFlapSettings": {
+    "visible": true,
+    "theme": "solari-obsidian",
+    "rowCount": 5,
+    "dueWindow": "12h",
+    "showSeconds": false,
+    "secondsTickMode": "crisp",
+    "refreshCadenceMinutes": 60,
+    "actionDelaySeconds": 5,
+    "flipSpeed": "extended",
+    "fontStyle": "mono",
+    "textClarity": "split-flap",
+    "textSize": "standard",
+    "soundEnabled": true,
+    "soundStyle": "typewriter",
+    "soundVolume": 0.7,
+    "minuteSoundMode": "silent",
+    "countdownUpdateCadence": "live-1m",
+    "soundOnRefresh": true,
+    "soundOnRowAction": true,
+    "preRefreshChime": true,
+    "chimeStyle": "airport-4note",
+    "chimeTempo": "unhurried",
+    "quietHoursEnabled": false,
+    "quietStartHour": 22,
+    "quietEndHour": 7,
+    "announceEnabled": true,
+    "announcePersona": "concourse-pa",
+    "announceVoiceURI": "",
+    "announceRate": 0.9,
+    "announcePitch": 0.96,
+    "announceChimeLead": true,
+    "announceClosingChime": true,
+    "closingChimeStyle": "closing-cadence",
+    "autoAnnounceNewEvents": false,
+    "autoAnnounceOnRefresh": false,
+    "includeTasks": true
+  },
+  "tickerSettings": {
+    "visible": true,
+    "paused": false,
+    "includeColumnNotes": true,
+    "includeMutedColumns": false,
+    "selectedColumnIds": "all",
+    "includeCustomNotes": true,
+    "customNotes": [],
+    "speed": "medium",
+    "fontStyle": "sans",
+    "textSize": "standard",
+    "bannerStyle": "match-board",
+    "separator": "dot",
+    "pauseOnHover": true,
+    "uppercase": false
+  }
+}
